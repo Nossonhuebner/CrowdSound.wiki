@@ -1,6 +1,6 @@
 Welcome to the CrowdSound wiki!
 
-[MVP List](https://github.com/Nossonhuebner/CrowdSound/wiki/MVP-List)
+[MVP List](MVP-List)
 
 [Database Schema](https://github.com/Nossonhuebner/CrowdSound/wiki/Database-Schema)
 
