@@ -2,7 +2,7 @@ Welcome to the CrowdSound wiki!
 
 [MVP List](MVP-List)
 
-[Database Schema](https://github.com/Nossonhuebner/CrowdSound/wiki/Database-Schema)
+[Database Schema](Database-Schema)
 
 [Routes](https://github.com/Nossonhuebner/CrowdSound/wiki/Routes)
 
