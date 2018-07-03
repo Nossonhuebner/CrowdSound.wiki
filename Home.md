@@ -1,8 +1,9 @@
 Welcome to the CrowdSound wiki!
 
-
+# CrowdSound Design Documents
 
 ***
+
 
  * [MVP List](MVP-List)
 
@@ -13,5 +14,8 @@ Welcome to the CrowdSound wiki!
  * [Sample State](Sample-State)
 
  * [Component Hierarchy with Wireframes](Component-Hierarchy-with-Wireframes)
+
+
+
 
 ***
