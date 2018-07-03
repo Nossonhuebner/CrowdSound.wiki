@@ -1,11 +1,11 @@
 Welcome to the CrowdSound wiki!
 
-[MVP List](MVP-List)
++[MVP List](MVP-List)
 
-[Database Schema](Database-Schema)
++[Database Schema](Database-Schema)
 
-[Routes](https://github.com/Nossonhuebner/CrowdSound/wiki/Routes)
++[Routes](Routes)
 
-[Sample State](https://github.com/Nossonhuebner/CrowdSound/wiki/Sample-State)
++[Sample State](Sample-State)
 
-[Component Hierarchy with Wireframes](https://github.com/Nossonhuebner/CrowdSound/wiki/Component-Hierarchy-with-Wireframes)
++[Component Hierarchy with Wireframes](Component-Hierarchy-with-Wireframes)
