@@ -1,26 +1,17 @@
-Welcome to the CrowdSound wiki!
+# Welcome to the CrowdSound wiki!
 
 
 
 ***
 
-+ [MVP List](MVP-List)
+ * [MVP List](MVP-List)
 
-+ [Database Schema](Database-Schema)
+ * [Database Schema](Database-Schema)
 
-+ [Routes](Routes)
+ * [Routes](Routes)
 
-+ [Sample State](Sample-State)
+ * [Sample State](Sample-State)
 
-+ [Component Hierarchy with Wireframes](Component-Hierarchy-with-Wireframes)
-***
-
-***
-
-***
-
-***
-
-***
+ * [Component Hierarchy with Wireframes](Component-Hierarchy-with-Wireframes)
 
 ***
