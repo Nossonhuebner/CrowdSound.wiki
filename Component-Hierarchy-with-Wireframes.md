@@ -1,6 +1,6 @@
 [standard page](https://drive.google.com/open?id=0B6M-QDrxB03bb1psSUVjd3QyNHRoZnI5Skp6UWVaSTJaRlVZ)
 
-![](https://imgur.com/drqcXKB)
+![](https://i.imgur.com/drqcXKB.png)
 
 
 
@@ -12,13 +12,13 @@
 
 [User page](https://drive.google.com/open?id=1MsY_1DGCUqHTv2QbjNED_L2dVA3jKl75)
 
-![user page](https://imgur.com/QWnl9ld)
+![user page](https://i.imgur.com/QWnl9ld.png)
 
 
 
 [Logged out / home page](https://drive.google.com/open?id=0B6M-QDrxB03bRUNLVms0cENvLVo4MkdyYU9rdUM0VDFZSG1j)
 
-![Logged out / home page](https://imgur.com/Z1Uluxt)
+![Logged out / home page](https://i.imgur.com/Z1Uluxt.png)
 
 
 
