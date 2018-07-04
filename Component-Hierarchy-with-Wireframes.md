@@ -1,7 +1,5 @@
 [standard page](https://drive.google.com/open?id=0B6M-QDrxB03bb1psSUVjd3QyNHRoZnI5Skp6UWVaSTJaRlVZ)
 
-![asdf](https://photos.app.goo.gl/66dRiDxcG3caWtbw5)
-
 [single track page](https://drive.google.com/open?id=0B6M-QDrxB03bZHM5QkRSQnh6N0JaeXp2U3Y2ZHNrTTlIZDlz)
 
 [User page](https://drive.google.com/open?id=1MsY_1DGCUqHTv2QbjNED_L2dVA3jKl75)
