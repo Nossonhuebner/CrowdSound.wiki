@@ -4,37 +4,61 @@
     albums: {
       1: {
         id: 1,
+        title: "Blue skies",
         imageUrl: "www.imgur.com/1242f3",
         artistId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        title: "Over the hill",
+        imageUrl: "www.imgur.com/gr84bf3",
         author_id: 25
       }
     },
-    likes: {
+    artists: {
       1: {
-        id: 1,
-        chirp_id: 2,
-        user_id: 11
+         name: "Sia",
+         profilePic: "www.imgur.com/s5g23g4"
       },
       2: {
-        id: 2,
-        chirp_id: 1,
-        user_id: 11
+         name: "Lil Punk",
+         profilePic: "www.imgur.com/r23234b"
+      }
+    },
+    tracks: {
+      1: {
+         title: "Chandalier",
+         trackUrl: "www.soundcloud.com/sq2qaabgwe4",
+         artistId: 23,
+         albumId: 63
+      },
+      2: {
+         title: "Too long",
+         trackUrl: "www.soundcloud.com/s5g2safe3g4",
       }
     },
     users: {
       11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+         username: "robster90",
+         profilePic: "www.imgur.com/sdf3g4",
+         artistId: 17,
+         albumId: 11
       },
       25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+         username: "jameswacht",
+         profilePic: "www.imgur.com/sg3f3g9"
+      }
+    },
+    comments: {
+      1: {
+         body: "awesome song!",
+         userId: 23,
+         trackId: 17
+      },
+      2: {
+         body: "+++1",
+         userId: 25,
+         trackId: 12
       }
     }
   },
