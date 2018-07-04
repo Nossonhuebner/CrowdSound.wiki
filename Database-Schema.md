@@ -49,7 +49,6 @@
 | updated at| datetime      |   not null  |
 
 
-
 | follows        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
@@ -57,6 +56,8 @@
 | followed_id | integer    |    not null indexed, foreign key |
 
 * index on [:follower_id, :followed_id], unique: true
+
+
 
 | track likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
@@ -66,6 +67,8 @@
 
 * index on [:track_id, :user_id], unique: true
 
+
+
 |  track reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
@@ -74,6 +77,8 @@
 
 * index on [:track_id, :user_id], unique: true
 
+
+
 |  playlist reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
@@ -81,6 +86,8 @@
 | user_id | integer    |    not null indexed, foreign key |
 
 * index on [:playlist_id, :user_id], unique: true
+
+
 
 | playlist likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
@@ -91,6 +98,8 @@
 * index on [:playlist_id, :user_id], unique: true
 
 
+
+
 |  album reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
@@ -98,6 +107,8 @@
 | user_id | integer    |    not null indexed, foreign key |
 
 * index on [:album_id, :user_id], unique: true
+
+
 
 | album likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
