@@ -18,7 +18,7 @@
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
 | title    | string      |   not null , indexed |
-| artist id | integer  |  not null, indexed, foreign key  |
+| artist_id | integer  |  not null, indexed, foreign key  |
 | created at| datetime      |   not null  |
 | updated at| datetime      |   not null  |
 
@@ -26,8 +26,8 @@
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
 | title    | string      |   not null |
-| artist id | integer    |    not null indexed, foreign key |
-| album id | integer    |   not null, indexed, foreign key  |
+| artist_id | integer    |    not null indexed, foreign key |
+| album_id | integer    |   not null, indexed, foreign key  |
 | created at| datetime      |   not null    |
 | updated at| datetime      |   not null  |
 
@@ -35,7 +35,7 @@
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
 | title    | string      |   not null |
-| user id | integer    |    not null, indexed, foreign key  |
+| user_id | integer    |    not null, indexed, foreign key  |
 | created at| datetime      |   not null    |
 | updated at| datetime      |   not null  |
 
@@ -43,50 +43,66 @@
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
 | body    | text      |   not null |
-| user id | integer    |    not null indexed, foreign key |
-| track id | integer    |   not null, indexed, foreign key  |
+| user_id | integer    |    not null indexed, foreign key |
+| track_id | integer    |   not null, indexed, foreign key  |
 | created at| datetime      |   not null    |
 | updated at| datetime      |   not null  |
 
 
-| song likes        | Data type     | Details  |
-| ------------- |:-------------:| -----:|
-| id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
 
 | follows        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| follower id    | integer    |    not null indexed, foreign key |
-| followed id | integer    |    not null indexed, foreign key |
+| follower_id    | integer    |    not null indexed, foreign key |
+| followed_id | integer    |    not null indexed, foreign key |
 
-|  song reposts        | Data type     | Details  |
+* index on [:follower_id, :followed_id], unique: true
+
+| track likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
+| track_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:track_id, :user_id], unique: true
+
+|  track reposts        | Data type     | Details  |
+| ------------- |:-------------:| -----:|
+| id     | integer | not null, primary key|
+| track_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:track_id, :user_id], unique: true
 
 |  playlist reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
+| playlist_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:playlist_id, :user_id], unique: true
 
 | playlist likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
+| playlist_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:playlist_id, :user_id], unique: true
+
 
 |  album reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
+| album_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:album_id, :user_id], unique: true
 
 | album likes        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| track id    | integer    |    not null indexed, foreign key |
-| user id | integer    |    not null indexed, foreign key |
+| album_id    | integer    |    not null indexed, foreign key |
+| user_id | integer    |    not null indexed, foreign key |
+
+* index on [:album_id, :user_id], unique: true
