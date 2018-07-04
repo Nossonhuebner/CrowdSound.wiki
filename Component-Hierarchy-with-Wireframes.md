@@ -7,7 +7,7 @@
 [Logged out / home page](https://drive.google.com/open?id=0B6M-QDrxB03bRUNLVms0cENvLVo4MkdyYU9rdUM0VDFZSG1j)
 
 
-Functional Component Hierarchy:
+### Functional Component Hierarchy:
 
 * root 
     * App 
@@ -15,7 +15,7 @@ Functional Component Hierarchy:
         * current body
         * playback bar
 
-Menu bar 
+### Menu bar 
 * menu bar
     * home link
     * search bar
@@ -27,7 +27,7 @@ Menu bar
         * messages 
 
 
-Playback bar 
+### Playback bar 
 * playback bar 
     * play settings
     * playback 
