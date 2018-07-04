@@ -6,7 +6,7 @@
 
 [single track page](https://drive.google.com/open?id=0B6M-QDrxB03bZHM5QkRSQnh6N0JaeXp2U3Y2ZHNrTTlIZDlz)
 
-![single track page](https://imgur.com/caO76N1)
+![single track page](https://i.imgur.com/caO76N1.png)
 
 
 
