@@ -34,7 +34,7 @@
 | playlists       | Data type     | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key|
-| title    | string      |   not null , indexed |
+| title    | string      |   not null |
 | user id | integer    |    not null, indexed, foreign key  |
 | created at| datetime      |   not null    |
 | updated at| datetime      |   not null  |
