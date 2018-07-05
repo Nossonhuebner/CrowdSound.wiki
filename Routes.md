@@ -26,6 +26,11 @@
 * `#/` - splash page
 * `#/stream` logged in homepage
 * `#/upload`
-* 
+
+* `#/username` - artist page
+* `#/:user_name/:track_name` - track show page
+* `#/username/set/:album_id` - album page
+
+
 ## Modal 
 * login
