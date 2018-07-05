@@ -2,7 +2,7 @@
 | Users        | Data type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer| | not null, primary key
-| `username`      | string      |   not null, indexed, unique |
+| `email / username`      | string      |   not null, indexed, unique |
 | `password digest`| string     |    not null |
 | `session token`| string      |    not null, indexed, unique |
 | `profile_pic_url`| string     |   |
