@@ -1,5 +1,5 @@
 ## `users`
-| Users        | Data type           | Details  |
+| User / Artist        | Data type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer| | not null, primary key
 | `email / username`      | string      |   not null, indexed, unique |
@@ -9,14 +9,6 @@
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
 
-## `artists`
-| artists      | Data type     | Details  |
-| ------------- |:-------------:| -----:|
-| `id`     | integer | not null, primary key|
-| `name`    | string      |   not null |
-| `image_url`| string     |  |
-| `created at`| datetime      |   not null    |
-| `updated at`| datetime      |   not null  |
 
 | follows        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
