@@ -1,6 +1,3 @@
 * Frontend 
 
-* * Backend 
-* * sd
-* * sadf
-* * * sadf
+* Backend 
