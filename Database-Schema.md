@@ -52,7 +52,9 @@
 | `title`    | string      |   not null |
 | `track_url`| string     | not null |
 | `artist_id` | integer    |    not null indexed, foreign key |
-| `album_id` | integer    |   not null, indexed, foreign key  |
+| `album_id` | integer    |    |
+| `genre`| string     |  |
+| `description`| string     |  |
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
 
