@@ -1,13 +1,13 @@
 # Routes
 
 ## HTML 
-* `GET / StaticPagesController#root`
+* `GET / StaticPagesController#root
 
 ## Backend 
-    * sd
-    * sd
-    * sd
-    * sd
+    * 
+    * 
+    * 
+    * 
 
 ## Frontend 
     * `/` - splash page
