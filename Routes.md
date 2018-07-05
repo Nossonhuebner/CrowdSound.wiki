@@ -1,15 +1,18 @@
-# HTML 
+# Routes
+
+## HTML 
 * `GET / StaticPagesController#root`
 
-* Backend 
+## Backend 
     * 
     * 
     * 
     * 
 
-* Frontend 
+## Frontend 
+    * `/` - splash page
     * 
     * 
     * 
-    * 
-
+## Modal 
+* login
