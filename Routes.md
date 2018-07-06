@@ -15,13 +15,21 @@
 
 ### `track` 
 * `POST  /api/tracks` - new track 
-* `PATCH  /api/tracks/:track_id` - edit track  
-* `GET  /api/tracks/:track_id` - get track 
-
+* `PATCH  /api/tracks/:track_id` - edit own track  
+* `GET  /api/tracks/:track_id` - get track
+* `DELETE  /api/tracks/:track_id` - delete own track
 
 ### `artist`
 * `GET /api/artists/:artist_id` - get artist info / works
 * `PATCH /api/artists/::artist_id` - edit own profile
+
+### `album`
+* `GET /api/album/:album_id` - get artist album
+* `PATCH /api/album/:album_id` - edit own album
+
+### `likes`
+* `POST /api/tracks/:track_id/likes` - like
+* `DELETE /api/tracks/:track_id/likes` - unlike
 
 
 
