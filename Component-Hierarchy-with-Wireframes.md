@@ -19,7 +19,7 @@
 * root 
     * App 
         * menu bar
-        * current body
+        * current page
         * playback bar
 
 ### Menu bar 
