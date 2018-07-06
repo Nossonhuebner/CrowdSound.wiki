@@ -6,6 +6,7 @@
 | `password digest`| string     |    not null |
 | `session token`| string      |    not null, indexed, unique |
 | `profile_pic_url`| string     |   |
+| `banner_pic_url`| string     |   |
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
 
