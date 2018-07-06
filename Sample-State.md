@@ -21,26 +21,30 @@
          trackUrl: "www.soundcloud.com/sq2qaabgwe4",
          artistId: 23,
          albumId: 63,
-         likes: 20042
+         likers: [34, 134, 235, 246, 246, 2453]
       },
       2: {
          title: "Too long",
          trackUrl: "www.soundcloud.com/s5g2safe3g4",
          artistId: 23,
          albumId: 42,
-         likes: 23421
+         likers: [234, 246, 5638, 3246575, 357645327]
       }
     },
     users: {
       11: {
          username: "robster90",
          profilePic: "www.imgur.com/sdf3g4",
-         bannerId: "www.imgur.com/sew13424"
+         bannerId: "www.imgur.com/sew13424",
+         following: [1, 2, 6, 13, 24, 63, 39],
+         followers: [234, 643, 2411, 9238]
       },
       25: {
          username: "jameswacht",
          profilePic: "www.imgur.com/sg3f3g9",
-         bannerId: "www.imgur.com/we13v24"
+         bannerId: "www.imgur.com/we13v24",
+         following: [43, 23, 346, 13613, 24365],
+         followers: [234, 3256]
       }
     },
     comments: {
