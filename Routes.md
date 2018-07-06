@@ -32,13 +32,13 @@
 
 
 
-## Frontend 
+## `Frontend` 
 * `#/` - splash page / feed
 * `#/stream` logged in homepage
 
 
 
-### logged-in pages
+### `logged-in pages`
 * `#/upload`
 * `#/you/history` - full playback history
 * `#/you/following` - all follows
@@ -47,7 +47,7 @@
 * `#/settings` 
 
 
-### artist pages
+### `artist pages`
 * `#/:username` - artist show page
 * `#/:username/albums` - artist album page
 * `#/:username/tracks` - artist tracks page
@@ -55,9 +55,9 @@
 * `#/:user_name/:track_name` - track show page
 * `#/username/set/:album_id` - album page
 
-### misc
+### `misc`
 * `#/charts` -top fifty
 * `#/discover` - new tracks, featured, personalized suggestions based on likes / playback history
 
-## Modal 
+## `Moda`l 
 * login
