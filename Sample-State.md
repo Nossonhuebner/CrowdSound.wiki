@@ -15,38 +15,32 @@
         author_id: 25
       }
     },
-    artists: {
-      1: {
-         name: "Sia",
-         profilePic: "www.imgur.com/s5g23g4"
-      },
-      2: {
-         name: "Lil Punk",
-         profilePic: "www.imgur.com/r23234b"
-      }
-    },
     tracks: {
       1: {
          title: "Chandalier",
          trackUrl: "www.soundcloud.com/sq2qaabgwe4",
          artistId: 23,
-         albumId: 63
+         albumId: 63,
+         likes: 20042
       },
       2: {
          title: "Too long",
          trackUrl: "www.soundcloud.com/s5g2safe3g4",
+         artistId: 23,
+         albumId: 42,
+         likes: 23421
       }
     },
     users: {
       11: {
          username: "robster90",
          profilePic: "www.imgur.com/sdf3g4",
-         artistId: 17,
-         albumId: 11
+         bannerId: "www.imgur.com/sew13424"
       },
       25: {
          username: "jameswacht",
-         profilePic: "www.imgur.com/sg3f3g9"
+         profilePic: "www.imgur.com/sg3f3g9",
+         bannerId: "www.imgur.com/we13v24"
       }
     },
     comments: {
@@ -66,8 +60,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    comment: ["Comment body cannot be blank"],
+    login: {login: ["Incorrect username/password combination"]},
+    session: {["Comment body cannot be blank"]}
   },
   session: { currentUserId: 25 }
 }
