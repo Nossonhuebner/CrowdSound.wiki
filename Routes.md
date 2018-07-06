@@ -16,7 +16,7 @@
 ### `track` 
 * `POST  /api/tracks` - new track 
 * `PATCH  /api/tracks/:track_id` - edit track  
-* `GET  /api/tracks/:track_id` - get track  
+* `GET  /api/tracks/:track_id` - get track 
 
 
 ### `artist`
@@ -24,6 +24,8 @@
 * `PATCH /api/artists/::artist_id` - edit own profile
 
 
+
+* * * search?
 
 
 
@@ -58,6 +60,7 @@
 ### `misc`
 * `#/charts` -top fifty
 * `#/discover` - new tracks, featured, personalized suggestions based on likes / playback history
+* `#/search?:search_term` 
 
 ## `Moda`l 
 * login
