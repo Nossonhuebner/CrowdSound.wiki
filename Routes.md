@@ -21,7 +21,7 @@
 
 ### `artist`
 * `GET /api/artists/:artist_id` - get artist info / works
-* `PATCH /api/artists/::artist_id` - edit own profile
+* `PATCH /api/artists/:artist_id` - edit own profile
 
 ### `album`
 * `GET /api/album/:album_id` - get artist album
@@ -33,8 +33,8 @@
 
 
 
-* * * search?
-
+### `search` 
+* `GET /api/search/:query_string
 
 
 
@@ -50,10 +50,10 @@
 
 ### `logged-in pages`
 * `#/upload`
-* `#/you/history` - full playback history
-* `#/you/following` - all follows
-* `#/you/likes` - liked tracks
-* `#/you/collection` - overview (recent history, likes, following)
+* `#/history` - full playback history
+* `#/following` - all follows
+* `#/likes` - liked tracks
+* `#/collection` - overview (recent history, likes, following)
 * `#/settings` 
 
 
@@ -70,5 +70,5 @@
 * `#/discover` - new tracks, featured, personalized suggestions based on likes / playback history
 * `#/search?:search_term` 
 
-## `Moda`l 
+## `Modal`
 * login
