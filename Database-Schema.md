@@ -5,8 +5,7 @@
 | `email / username`      | string      |   not null, indexed, unique |
 | `password digest`| string     |    not null |
 | `session token`| string      |    not null, indexed, unique |
-| `profile_pic_url`| string     |   |
-| `banner_pic_url`| string     |   |
+
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
 
@@ -15,7 +14,7 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key|
 | `follower_id`    | integer    |    not null indexed, foreign key |
-| `followed_id` | integer    |    not null indexed, foreign key |
+| `followee_id` | integer    |    not null indexed, foreign key |
 
 * index on `[:follower_id, :followed_id], unique: true`
 
@@ -24,7 +23,6 @@
 | ------------- |:-------------:| -----:|
 | `id `    | integer | not null, primary key|
 | `title`   | string      |   not null , indexed |
-| `image_url`| string     |  |
 | `artist_id` | integer  |  not null, indexed, foreign key  |
 | `created at`| datetime      |   not null  |
 | `updated at`| datetime      |   not null  |
