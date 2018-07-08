@@ -5,10 +5,9 @@
 | `email / username`      | string      |   not null, indexed, unique |
 | `password digest`| string     |    not null |
 | `session token`| string      |    not null, indexed, unique |
-
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
-
+* Note: all users are artists
 
 | follows        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
@@ -31,9 +30,9 @@
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key|
 | `album_id`    | integer    |    not null indexed, foreign key |
-| `user_id` | integer    |    not null indexed, foreign key |
+| `artist_id` | integer    |    not null indexed, foreign key |
 
-* index on `[:album_id, :user_id], unique: true`
+* index on `[:album_id, :artist_id], unique: true`
 
 
 ## `tracks`
@@ -53,9 +52,9 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key|
 | `track_id`    | integer    |    not null indexed, foreign key |
-| `user_id` | integer    |    not null indexed, foreign key |
+| `artist_id` | integer    |    not null indexed, foreign key |
 
-* index on `[:track_id, :user_id], unique: true`
+* index on `[:track_id, :artist_id], unique: true`
 
 
 ## comments
@@ -63,7 +62,7 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key|
 | `body`    | text      |   not null |
-| `user_id` | integer    |    not null indexed, foreign key |
+| `artist_id` | integer    |    not null indexed, foreign key |
 | `track_id` | integer    |   not null, indexed, foreign key  |
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
