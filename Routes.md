@@ -7,7 +7,7 @@
 
 ## Backend 
 ### `users`
-* `POST  /api/users` - sign up 
+* `POST  /api/artists` - sign up 
 * 
 ### `session`
 * `POST  /api/session` - log in 
@@ -58,12 +58,12 @@
 
 
 ### `artist pages`
-* `#/:username` - artist show page
-* `#/:username/albums` - artist album page
-* `#/:username/tracks` - artist tracks page
-* `#/:username/reposts` - artist reposts page
-* `#/:user_name/:track_name` - track show page
-* `#/username/set/:album_id` - album page
+* `#/:artist_name` - artist show page
+* `#/:artist_name/albums` - artist album page
+* `#/:artist_name/tracks` - artist tracks page
+* `#/:artist_name/reposts` - artist reposts page
+* `#/:artist_name/:track_name` - track show page
+* `#/:artist_name/set/:album_id` - album page
 
 ### `misc`
 * `#/charts` -top fifty
