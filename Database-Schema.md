@@ -31,7 +31,7 @@
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key|
 | `album_id`    | integer    |    not null indexed, foreign key |
-| `artist_id` | integer    |    not null indexed, foreign key |
+| `user_id` | integer    |    not null indexed, foreign key |
 
 * index on `[:album_id, :artist_id], unique: true`
 
@@ -53,7 +53,13 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key|
 | `track_id`    | integer    |    not null indexed, foreign key |
-| `artist_id` | integer    |    not null indexed, foreign key |
+| `user_id` | integer    |    not null indexed, foreign key |
+
+| likes        | Data type     | Details  |
+| ------------- |:-------------:| -----:|
+| `id`     | integer | not null, primary key|
+| `track_id`    | integer    |    not null indexed, foreign key |
+| `user_id` | integer    |    not null indexed, foreign key |
 
 * index on `[:track_id, :artist_id], unique: true`
 
@@ -63,7 +69,7 @@
 | ------------- |:-------------:| -----:|
 | `id`     | integer | not null, primary key|
 | `body`    | text      |   not null |
-| `artist_id` | integer    |    not null indexed, foreign key |
+| `user_id` | integer    |    not null indexed, foreign key |
 | `track_id` | integer    |   not null, indexed, foreign key  |
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
