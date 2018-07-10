@@ -44,10 +44,15 @@
 | `track_url`| string     | not null |
 | `artist_id` | integer    |    not null indexed, foreign key |
 | `album_id` | integer    |    |
-| `genre`| string     |  |
+| `genre_id`| id     |  |
 | `description`| string     |  |
+| `plays`| integer     |  |
 | `created at`| datetime      |   not null    |
 | `updated at`| datetime      |   not null  |
+
+|  genre       | Data type     | Details  |
+| ------------- |:-------------:| -----:|
+| `name`     | string | not null, primary key|
 
 |  track reposts        | Data type     | Details  |
 | ------------- |:-------------:| -----:|
