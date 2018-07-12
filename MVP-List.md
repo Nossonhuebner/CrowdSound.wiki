@@ -1,7 +1,7 @@
 * ## New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (listening to music)
+* Users can't use certain features without logging in (add music, like/repost songs)
 
 * ## Hosting on Heroku
 
