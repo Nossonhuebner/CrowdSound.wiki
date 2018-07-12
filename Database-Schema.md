@@ -27,14 +27,6 @@
 | `created at`| datetime      |   not null  |
 | `updated at`| datetime      |   not null  |
 
-|  album reposts        | Data type     | Details  |
-| ------------- |:-------------:| -----:|
-| `id`    | integer | not null, primary key|
-| `album_id`    | integer    |    not null indexed, foreign key |
-| `user_id` | integer    |    not null indexed, foreign key |
-
-* index on `[:album_id, :artist_id], unique: true`
-
 
 ## `tracks`
 | tracks        | Data type     | Details  |
