@@ -10,7 +10,7 @@
 * Logged in users can add audio tracks, as well as edit / delete their own uploads
 
 * ## Playing songs with progress bar with continuous play
-* Music plays continuously while navigation throughout the site
+* Music plays continuously while navigating throughout the site
 
 * ## Comments
 * Each track displays its comments
