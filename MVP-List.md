@@ -17,7 +17,6 @@
 * Signed in users can comment on a track
 
 * ## User pages
-* Users can manage their profile, as well as check their messages
-* Users can see their personal content and followers
+* Users have a page of their albums / tracks
 
 
